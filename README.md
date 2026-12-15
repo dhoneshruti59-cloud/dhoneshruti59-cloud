@@ -3,6 +3,14 @@
 
 
 ## 🌐 Socials:
+🔐 Cyber Security Internship
+Currently working as a Cyber Security Intern at Future Interns.
+- Learning Cyber Security Fundamentals
+- Exploring Website Security
+- Learning Vulnerability Assessment
+- Understanding Phishing Detection
+- Practicing API Security Analysis
+  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Shruti Sunil Dhone) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhoneshruti59@gmail.com) 
 
 # 💻 Tech Stack:
